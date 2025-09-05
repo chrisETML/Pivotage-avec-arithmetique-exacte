@@ -1,0 +1,23 @@
+
+
+Classe Uint
+- Constructeur, opérateurs +=, + fonctionnels (affichage en binaire brut de la suite de Fibonacci)
+- Opérateurs de comparaison
+- Opérateurs *= et * (factorielle)
+- Opérateurs - / % (Gestion des erreurs, Fibonacci, factorielle à l'envers, génération de nombres premiers)
+- Affichage en base 10 par défaut, dans une base quelconque
+
+Classe Sint
+- Opérateur unaire -
+- Gestion correcte du signe (factorielle de nombre négatifs, Fibonacci négatifs, génération de clés de cryptage)
+
+Classe Rat
+- Lecture
+- Écriture
+- Opérateurs arithmétiques, d'affectations, de comparaison, d'affichage, de saisie
+
+Intégration
+- Lecture d'un fichier avec les coefficients d'un système d'équations linéaires
+- Adaptation de la procédure de pivotage pour des vector<Rat>
+- Affichage du système après chaque pivotage
+- Résultats corrects (solution du système: (1 1 1 1 1 1)
